@@ -1,0 +1,148 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center; 
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+
+.container {
+    background-color: #d8d5d5;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 480px; 
+    box-sizing: border-box;
+}
+
+
+#form-hilda-23552011273 {
+    margin-top: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 5px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #444;
+}
+
+
+input[type="text"],
+input[type="email"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 13px;
+    transition: border-color 0.3s;
+    appearance: none; 
+    -webkit-appearance: none;
+}
+
+input:focus, select:focus {
+    border-color: #4A90E2;
+    outline: none;
+}
+
+
+.select-wrapper {
+    position: relative;
+}
+
+.select-wrapper::after {
+    content: '▼';
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: #555;
+    font-size: 12px;
+}
+
+.agreement-group {
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+}
+
+.agreement-group input[type="checkbox"] {
+    margin-right: 10px;
+    width: 18px;
+    height: 18px;
+}
+
+
+.submit-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #4A90E2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+
+.submit-button:hover {
+    background-color: #3a7bd5; 
+}
+
+
+.error-message {
+    color: #e74c3c; 
+    font-size: 13px;
+    margin-top: 4px;
+    height: 15px; 
+}
+
+input.input-error,
+select.input-error {
+    border-color: #e74c3c !important;
+}
+
+
+input:focus, select:focus {
+    border-color: #4A90E2; 
+    outline: none;
+}
+
+
+input.input-error:focus,
+select.input-error:focus {
+    border-color: #e74c3c !important;
+}
+
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 13px;
+    color: #888;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
